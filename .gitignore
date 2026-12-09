@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Licensed CRSP datasets
+*.csv
+*.csv.gz
+data/
